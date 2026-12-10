@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: Se utilizar este software, cite-o conforme os metadados abaixo.
+title: 'Cartesiana em Movimento: ambiente educacional interativo para o ensino de Matemática
+  por reconhecimento de gestos, mouse e teclado'
+type: software
+authors:
+- family-names: Pereira Filho
+  given-names: Renato Dutra
+  affiliation: Universidade Federal do Rio Grande (FURG)
+version: 2.2.4
+license: BSD-3-Clause
+repository-code: https://github.com/RDPF/cartesiana-em-movimento
+abstract: 'Software educacional em Python/Tkinter destinado ao 6º e ao 7º anos do Ensino Fundamental.
+  Integra a exploração de pares ordenados, trajetórias, transformações geométricas e números
+  na reta por quatro aplicações: Caminho Cartesiano, Robô no Plano, Controle Aéreo e Reta Numérica/Reta
+  dos Inteiros. Oferece interação por mouse, teclado ou reconhecimento de gestos com webcam,
+  ampliação tipográfica e alto contraste. O uso pedagógico pode articular a construção de uma
+  malha de papel, a previsão de resultados e a experimentação digital. A versão 2.2.4 mantém
+  quatro módulos e adequa a nomenclatura da reta ao ano escolar. A suíte automatizada registra
+  72 testes aprovados em ambiente gráfico virtual; o autor relata funcionamento satisfatório
+  da webcam física. A validação quantitativa do reconhecimento gestual e a avaliação de aprendizagem
+  em sala não são demonstradas por esses testes.'
+keywords:
+- Educação Matemática
+- plano cartesiano
+- números inteiros
+- reconhecimento de gestos
+- software educacional
+- Ensino Fundamental
+- Python
+- acessibilidade

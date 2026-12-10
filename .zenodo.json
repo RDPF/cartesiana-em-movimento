@@ -1,0 +1,25 @@
+{
+  "title": "Cartesiana em Movimento: ambiente educacional interativo para o ensino de Matemática por reconhecimento de gestos, mouse e teclado",
+  "description": "Software educacional em Python/Tkinter destinado ao 6º e ao 7º anos do Ensino Fundamental. Integra a exploração de pares ordenados, trajetórias, transformações geométricas e números na reta por quatro aplicações: Caminho Cartesiano, Robô no Plano, Controle Aéreo e Reta Numérica/Reta dos Inteiros. Oferece interação por mouse, teclado ou reconhecimento de gestos com webcam, ampliação tipográfica e alto contraste. O uso pedagógico pode articular a construção de uma malha de papel, a previsão de resultados e a experimentação digital. A versão 2.2.4 mantém quatro módulos e adequa a nomenclatura da reta ao ano escolar. A suíte automatizada registra 72 testes aprovados em ambiente gráfico virtual; o autor relata funcionamento satisfatório da webcam física. A validação quantitativa do reconhecimento gestual e a avaliação de aprendizagem em sala não são demonstradas por esses testes.",
+  "creators": [
+    {
+      "name": "Pereira Filho, Renato Dutra",
+      "affiliation": "Universidade Federal do Rio Grande (FURG)"
+    }
+  ],
+  "upload_type": "software",
+  "license": "bsd-3-clause",
+  "access_right": "open",
+  "version": "2.2.4",
+  "keywords": [
+    "Educação Matemática",
+    "plano cartesiano",
+    "números inteiros",
+    "reconhecimento de gestos",
+    "software educacional",
+    "Ensino Fundamental",
+    "Python",
+    "acessibilidade"
+  ],
+  "language": "por"
+}

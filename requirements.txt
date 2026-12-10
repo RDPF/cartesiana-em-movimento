@@ -1,0 +1,5 @@
+# Python 3.11 ou 3.12 recomendado para o modo de gestos.
+# MediaPipe 0.10.21 já instala a variante de OpenCV necessária; não instale
+# opencv-python em paralelo para evitar dois pacotes fornecendo o mesmo cv2.
+mediapipe==0.10.21
+Pillow>=10,<13
